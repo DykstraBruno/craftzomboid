@@ -1,0 +1,17 @@
+{
+  "itemGroup.craftzomboid.main": "CraftZomboid",
+
+  "_comment_moodles": "moodle tooltips, populated in Phase 1",
+  "moodle.craftzomboid.hungry": "Hungry",
+  "moodle.craftzomboid.thirsty": "Thirsty",
+  "moodle.craftzomboid.tired": "Tired",
+  "moodle.craftzomboid.panicked": "Panicked",
+  "moodle.craftzomboid.bored": "Bored",
+  "moodle.craftzomboid.sad": "Sad",
+  "moodle.craftzomboid.bleeding": "Bleeding",
+  "moodle.craftzomboid.pain": "Pain",
+  "moodle.craftzomboid.sick": "Sick",
+  "moodle.craftzomboid.hypothermic": "Hypothermic",
+  "moodle.craftzomboid.hyperthermic": "Hyperthermic",
+  "moodle.craftzomboid.zombified": "Queasy"
+}
