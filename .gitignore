@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+bin/
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# VS Code
+.vscode/
+
+# Forge / MC dev
+run/
+runs/
+logs/
+crash-reports/
+saves/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config
+*.local
+gradle-app.setting
+!gradle-wrapper.jar
