@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "craftzomboid:can_opener",
+    "craftzomboid:crowbar",
+    "minecraft:shears",
+    "minecraft:iron_sword",
+    "minecraft:diamond_sword",
+    "minecraft:netherite_sword"
+  ]
+}

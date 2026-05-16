@@ -31,6 +31,8 @@
     "minecraft:pumpkin_pie",
     "minecraft:cake",
     "minecraft:cookie",
-    "minecraft:milk_bucket"
+    "minecraft:milk_bucket",
+    "craftzomboid:canned_beans",
+    "craftzomboid:canned_corn"
   ]
 }
