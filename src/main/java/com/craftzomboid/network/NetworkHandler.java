@@ -29,9 +29,25 @@ public final class NetworkHandler {
                 .decoder(SyncStatsPacket::decode)
                 .consumerMainThread(SyncStatsPacket::handle)
                 .add();
+
+        CHANNEL.messageBuilder(SyncBodyHealthPacket.class, nextId++, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(SyncBodyHealthPacket::encode)
+                .decoder(SyncBodyHealthPacket::decode)
+                .consumerMainThread(SyncBodyHealthPacket::handle)
+                .add();
+
+        CHANNEL.messageBuilder(TreatBodyPartPacket.class, nextId++, NetworkDirection.PLAY_TO_SERVER)
+                .encoder(TreatBodyPartPacket::encode)
+                .decoder(TreatBodyPartPacket::decode)
+                .consumerMainThread(TreatBodyPartPacket::handle)
+                .add();
     }
 
     public static void sendToPlayer(ServerPlayer player, Object msg) {
         CHANNEL.send(PacketDistributor.PLAYER.with(() -> player), msg);
+    }
+
+    public static void sendToServer(Object msg) {
+        CHANNEL.sendToServer(msg);
     }
 }
