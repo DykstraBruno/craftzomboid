@@ -6,8 +6,6 @@ import com.craftzomboid.network.SyncStatsPacket;
 import com.craftzomboid.registry.ModCapabilities;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.damagesource.DamageSource;
-import net.minecraft.world.damagesource.DamageTypes;
-import net.minecraft.world.entity.player.Player;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -95,10 +93,10 @@ public final class PlayerStatsTicker {
     }
 
     private static DamageSource starvationSource(ServerPlayer player) {
-        return player.level().damageSources().source(DamageTypes.STARVE);
+        return player.level().damageSources().starve();
     }
 
     private static DamageSource dehydrationSource(ServerPlayer player) {
-        return player.level().damageSources().source(DamageTypes.DRY_OUT);
+        return player.level().damageSources().dryOut();
     }
 }
