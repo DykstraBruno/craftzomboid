@@ -8,6 +8,15 @@
   "item.craftzomboid.painkillers": "Painkillers",
   "item.craftzomboid.suture_needle": "Suture Needle",
 
+  "item.craftzomboid.crowbar": "Crowbar",
+  "item.craftzomboid.can_opener": "Can Opener",
+  "item.craftzomboid.canned_beans": "Canned Beans",
+  "item.craftzomboid.canned_corn": "Canned Corn",
+
+  "message.craftzomboid.canned_food.needs_opener": "You need a can opener",
+  "message.craftzomboid.canned_food.opened": "Can opened",
+  "tooltip.craftzomboid.canned_food.sealed": "Sealed — needs an opener",
+
   "block.craftzomboid.fridge": "Fridge",
   "item.craftzomboid.fridge": "Fridge",
 

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "II",
+    " I"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_nugget" }
+  },
+  "result": {
+    "item": "craftzomboid:can_opener",
+    "count": 1
+  }
+}
