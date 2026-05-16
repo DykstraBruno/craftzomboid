@@ -90,6 +90,18 @@ public final class PlayerStatsTicker {
         if (player.isSleeping()) {
             stats.addFatigue(-FATIGUE_PER_SEC * 30f);
         }
+
+        TemperatureModel.tickOneSecond(player, stats);
+
+        float t = stats.getTemperature();
+        if (t < 5f || t > 35f) {
+            stats.addPanic(1.0f);
+        }
+        if (t < 0f) {
+            player.hurt(player.level().damageSources().freeze(), 0.5f);
+        } else if (t > 38f) {
+            player.hurt(player.level().damageSources().onFire(), 0.5f);
+        }
     }
 
     private static DamageSource starvationSource(ServerPlayer player) {
