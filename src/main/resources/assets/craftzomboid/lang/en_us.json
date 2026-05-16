@@ -39,6 +39,10 @@
   "screen.craftzomboid.body_diagram.r_leg": "Right Leg",
   "screen.craftzomboid.body_diagram.no_wounds": "No wounds",
 
+  "screen.craftzomboid.proximity_loot.title": "Nearby Containers",
+  "screen.craftzomboid.proximity_loot.empty": "No containers nearby",
+  "screen.craftzomboid.proximity_loot.slot_count": "%d slots",
+
   "wound.craftzomboid.scratch": "Scratch",
   "wound.craftzomboid.bite": "Bite",
   "wound.craftzomboid.laceration": "Laceration",
@@ -46,5 +50,6 @@
   "wound.craftzomboid.fracture": "Fracture",
 
   "key.categories.craftzomboid": "CraftZomboid",
-  "key.craftzomboid.open_body_diagram": "Open Body Status"
+  "key.craftzomboid.open_body_diagram": "Open Body Status",
+  "key.craftzomboid.open_proximity_loot": "Open Nearby Containers"
 }

@@ -2,6 +2,8 @@ package com.craftzomboid.client;
 
 import com.craftzomboid.CraftZomboid;
 import com.craftzomboid.client.screen.BodyDiagramScreen;
+import com.craftzomboid.network.NetworkHandler;
+import com.craftzomboid.network.OpenProximityLootPacket;
 import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
@@ -25,6 +27,14 @@ public final class ModKeybinds {
             CATEGORY
     );
 
+    public static final KeyMapping OPEN_PROXIMITY_LOOT = new KeyMapping(
+            "key." + CraftZomboid.MOD_ID + ".open_proximity_loot",
+            KeyConflictContext.IN_GAME,
+            InputConstants.Type.KEYSYM,
+            InputConstants.KEY_R,
+            CATEGORY
+    );
+
     private ModKeybinds() {}
 
     @Mod.EventBusSubscriber(modid = CraftZomboid.MOD_ID, value = Dist.CLIENT, bus = Mod.EventBusSubscriber.Bus.MOD)
@@ -32,6 +42,7 @@ public final class ModKeybinds {
         @SubscribeEvent
         public static void onRegister(RegisterKeyMappingsEvent event) {
             event.register(OPEN_BODY_DIAGRAM);
+            event.register(OPEN_PROXIMITY_LOOT);
         }
     }
 
@@ -42,6 +53,9 @@ public final class ModKeybinds {
         if (mc.player == null || mc.screen != null) return;
         while (OPEN_BODY_DIAGRAM.consumeClick()) {
             mc.setScreen(new BodyDiagramScreen());
+        }
+        while (OPEN_PROXIMITY_LOOT.consumeClick()) {
+            NetworkHandler.sendToServer(new OpenProximityLootPacket());
         }
     }
 }
