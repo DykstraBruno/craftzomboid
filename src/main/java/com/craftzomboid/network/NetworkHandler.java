@@ -41,6 +41,12 @@ public final class NetworkHandler {
                 .decoder(TreatBodyPartPacket::decode)
                 .consumerMainThread(TreatBodyPartPacket::handle)
                 .add();
+
+        CHANNEL.messageBuilder(OpenProximityLootPacket.class, nextId++, NetworkDirection.PLAY_TO_SERVER)
+                .encoder(OpenProximityLootPacket::encode)
+                .decoder(OpenProximityLootPacket::decode)
+                .consumerMainThread(OpenProximityLootPacket::handle)
+                .add();
     }
 
     public static void sendToPlayer(ServerPlayer player, Object msg) {
