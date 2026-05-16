@@ -1,7 +1,13 @@
 {
   "itemGroup.craftzomboid.main": "CraftZomboid",
 
-  "_comment_moodles": "moodle tooltips, populated in Phase 1",
+  "item.craftzomboid.bandage": "Bandage",
+  "item.craftzomboid.sterilized_bandage": "Sterilized Bandage",
+  "item.craftzomboid.disinfectant": "Disinfectant",
+  "item.craftzomboid.splint": "Splint",
+  "item.craftzomboid.painkillers": "Painkillers",
+  "item.craftzomboid.suture_needle": "Suture Needle",
+
   "moodle.craftzomboid.hungry": "Hungry",
   "moodle.craftzomboid.thirsty": "Thirsty",
   "moodle.craftzomboid.tired": "Tired",
@@ -13,5 +19,23 @@
   "moodle.craftzomboid.sick": "Sick",
   "moodle.craftzomboid.hypothermic": "Hypothermic",
   "moodle.craftzomboid.hyperthermic": "Hyperthermic",
-  "moodle.craftzomboid.zombified": "Queasy"
+  "moodle.craftzomboid.zombified": "Queasy",
+
+  "screen.craftzomboid.body_diagram.title": "Body Status",
+  "screen.craftzomboid.body_diagram.head": "Head",
+  "screen.craftzomboid.body_diagram.torso": "Torso",
+  "screen.craftzomboid.body_diagram.l_arm": "Left Arm",
+  "screen.craftzomboid.body_diagram.r_arm": "Right Arm",
+  "screen.craftzomboid.body_diagram.l_leg": "Left Leg",
+  "screen.craftzomboid.body_diagram.r_leg": "Right Leg",
+  "screen.craftzomboid.body_diagram.no_wounds": "No wounds",
+
+  "wound.craftzomboid.scratch": "Scratch",
+  "wound.craftzomboid.bite": "Bite",
+  "wound.craftzomboid.laceration": "Laceration",
+  "wound.craftzomboid.burn": "Burn",
+  "wound.craftzomboid.fracture": "Fracture",
+
+  "key.categories.craftzomboid": "CraftZomboid",
+  "key.craftzomboid.open_body_diagram": "Open Body Status"
 }
