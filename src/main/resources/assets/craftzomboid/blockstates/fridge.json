@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "craftzomboid:block/fridge" },
+    "facing=south": { "model": "craftzomboid:block/fridge", "y": 180 },
+    "facing=east":  { "model": "craftzomboid:block/fridge", "y": 90  },
+    "facing=west":  { "model": "craftzomboid:block/fridge", "y": 270 }
+  }
+}

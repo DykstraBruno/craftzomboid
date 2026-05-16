@@ -1,6 +1,7 @@
 package com.craftzomboid;
 
 import com.craftzomboid.network.NetworkHandler;
+import com.craftzomboid.registry.ModBlockEntities;
 import com.craftzomboid.registry.ModBlocks;
 import com.craftzomboid.registry.ModCapabilities;
 import com.craftzomboid.registry.ModCreativeTabs;
@@ -30,6 +31,7 @@ public final class CraftZomboid {
 
         ModItems.register(modBus);
         ModBlocks.register(modBus);
+        ModBlockEntities.register(modBus);
         ModEntities.register(modBus);
         ModEffects.register(modBus);
         ModSounds.register(modBus);
