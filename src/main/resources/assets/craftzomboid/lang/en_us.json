@@ -20,6 +20,16 @@
   "block.craftzomboid.fridge": "Fridge",
   "item.craftzomboid.fridge": "Fridge",
 
+  "entity.craftzomboid.zombie": "Zombie",
+  "entity.craftzomboid.zombie.shambler": "Shambler",
+  "entity.craftzomboid.zombie.crawler": "Crawler",
+  "entity.craftzomboid.zombie.stalker": "Stalker",
+
+  "death.attack.craftzomboid.bleeding": "%1$s bled out",
+  "death.attack.craftzomboid.zombie_bite": "%1$s was bitten by a zombie",
+  "death.attack.craftzomboid.zombie_scratch": "%1$s was scratched by a zombie",
+  "death.attack.craftzomboid.infection_fever": "%1$s succumbed to the infection",
+
   "effect.craftzomboid.painkiller": "Painkiller",
 
   "spoilage.craftzomboid.fresh": "Fresh",
